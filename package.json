@@ -1,0 +1,14 @@
+{
+  "name": "notion-like-app",
+  "version": "1.0.0",
+  "description": "A frontend-only Notion-like app",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
